@@ -9,6 +9,184 @@
     "curator": "Dr Corrie Jonn Block",
     "contact": "admin@cxocoaches.com"
   },
+  "pages": {
+    "about": {
+      "h1": "About this ranking: the method behind the global list",
+      "blocks": [
+        {
+          "meta": "Every entry on this global list is assessed against the rubric on this page, and the rubric is published in full. Any coach, ranked or not, can therefore see the reasoning and check it."
+        },
+        {
+          "h2": "What the global list measures"
+        },
+        {
+          "p": "This is an editorial ranking of practising executive coaches worldwide, curated by a named individual from public information. Nobody pays for a placement, nobody is charged to be included, and nobody is contacted for approval before an edition is published."
+        },
+        {
+          "p": "Its question is not who has the highest profile. It is who has visibly moved the practice forward and taught it openly."
+        },
+        {
+          "h2": "Weights and what they mean"
+        },
+        {
+          "insert": "weights"
+        },
+        {
+          "small": "No score here is computed. Each is an editorial judgement against published evidence, and the weights express emphasis rather than a calculation that produces a rank on its own. To claim more would be false precision."
+        },
+        {
+          "h2": "How published teaching is read"
+        },
+        {
+          "p": "The teaching criterion is scored by reading between three and five recent pieces from each candidate against six markers, then scoring the strongest three published within the last 24 months. Each entry names the pieces, so the judgement can be checked rather than taken on faith."
+        },
+        {
+          "insert": "markers"
+        },
+        {
+          "h2": "Why one network counts once"
+        },
+        {
+          "p": "Across the profession, a significant share of executive-coaching recognition traces back to one connected network: the Thinkers50 Coaching Legends programme is run with Marshall Goldsmith's 100 Coaches, the Thinkers50 coaching award is named after Goldsmith, and a large proportion of the coaches honoured are 100 Coaches members."
+        },
+        {
+          "p": "If a Legend induction, a Coaches50 listing, 100 Coaches membership and Goldsmith's endorsement were treated as four independent validations, independence would be considerably overstated. <strong>So recognition that originates in that network is counted as a single signal, at the level of its strongest element.</strong> Recognition from sources that stand genuinely apart, among them peer-reviewed publication, university appointments, professional-body governance and national press, is counted separately and weighted more heavily because of that independence."
+        },
+        {
+          "p": "The curator is treated under this adjustment exactly as anyone listed is."
+        },
+        {
+          "h2": "What a paid platform can and cannot show"
+        },
+        {
+          "p": "<strong>The writing is not penalised for appearing on a paid platform; the platform is simply disqualified as evidence of recognition.</strong> A fee-paying platform says nothing either way about the quality of a piece, and good work turns up on such platforms routinely. It cannot, though, take the place of independent judgement, because no independent party chose what appeared."
+        },
+        {
+          "ul": [
+            "<strong>Council and expert-panel memberships</strong> carry a fee. Whatever is published through them is read and scored on its merits like other writing, and the membership never counts as recognition.",
+            "<strong>Global Gurus</strong> assigns 30% of the weight in its own published methodology to public website voting, is open to self-nomination and is financed by advertisers. It is cited as a placement on a listing that is partly a public vote, never as an award.",
+            "<strong>Paid directory listings, sponsored profiles and entry-fee awards</strong> play no part in the recognition score."
+          ]
+        },
+        {
+          "p": "Also given no weight at all: numbers of followers, superlatives coaches apply to themselves unless a named third party is the source, client logos displayed without public disclosure, and any claim with no citable source behind it."
+        },
+        {
+          "h2": "Generosity, in terms that can be checked"
+        },
+        {
+          "p": "Generosity could easily become a matter of preference, so it is scored only on observable proxies:"
+        },
+        {
+          "insert": "generosity"
+        },
+        {
+          "h2": "Standards of verification"
+        },
+        {
+          "ul": [
+            "Every factual claim has a citable public source, and each source is logged with its access date.",
+            "Unless a credential has been checked against the body that issued it, it is described as published rather than verified. ICF's register carries a disclaimer that ICF does not verify the qualifications it lists, which is why entries read “as published by” and do not imply a registry check.",
+            "Claims that cannot be sourced are omitted; nothing is estimated or inferred in their place.",
+            "Any superlative is attributed in the entry itself to the person who made it.",
+            "No client is named unless either the client or the coach has made the engagement public."
+          ]
+        },
+        {
+          "h2": "If something is wrong"
+        },
+        {
+          "p": "Corrections are made on request where evidence supports them, and each is logged. A listed coach who asks to be removed will be removed promptly and without argument. Write to <a href=\"mailto:{contact}\">{contact}</a>."
+        },
+        {
+          "p": "Placement is never paid for. If that were ever to change, every entry affected would carry an advertising label and this methodology would be void."
+        },
+        {
+          "h2": "How often the list moves"
+        },
+        {
+          "p": "This site is reviewed quarterly. Its reviews are staggered with those of the two sister rankings, the GCC list at <a href=\"https://coachcxo.com/\">coachcxo.com</a> and the women's list at <a href=\"https://csuitecoach.org/\">csuitecoach.org</a>, so that one of the three is updated each month: every list keeps a genuine quarterly cycle, and they do not all change on one day. Expect small movement, one or two positions and only on evidence. A ranking that replaced most of its names every quarter would not be a ranking."
+        },
+        {
+          "p": "In each cycle every live claim is re-verified, sources and access dates are refreshed, nominations waiting in the queue are assessed against these criteria, and a dated changelog is published setting out what moved and why."
+        }
+      ]
+    },
+    "curator": {
+      "h1": "The curator and publisher",
+      "blocks": [
+        {
+          "meta": "Disclosure: who owns this site, who makes the ranking decisions, and on what basis they are made."
+        },
+        {
+          "h2": "{curator}"
+        },
+        {
+          "p": "{curator} is the curator and publisher of this global ranking, and the owner of the site. He is an academic and a practising executive coach. Every placement reflects his editorial judgement, applied against the <a href=\"/about.html\">published methodology</a> to material from public sources."
+        },
+        {
+          "h2": "Full disclosure"
+        },
+        {
+          "ul": [
+            "The two sister rankings in this network also belong to him: <a href=\"https://csuitecoach.org/\">csuitecoach.org</a>, which ranks women coaching at C-suite level, and <a href=\"https://coachcxo.com/\">coachcxo.com</a>, which ranks coaches practising in the Gulf.",
+            "None of the three ranks him. The person deciding the list is not on the list.",
+            "No one pays for a placement; there is no charge for inclusion, and no coach is contacted for approval before publication.",
+            "His own coaching practice makes him a competitor of several people ranked here, which is precisely why the methodology, the weighting and every exclusion are public in full: the reasoning is there to be checked, not taken on trust.",
+            "The methodology's interlink adjustment applies to him just as it does to everyone listed."
+          ]
+        },
+        {
+          "h2": "Why an academic"
+        },
+        {
+          "p": "Executive coaching has come under sustained and mostly fair criticism for lacking an evidence base, and rankings in the field have often reproduced the weakness, recycling the same self-reported accolades, treating paid placements as honours and repeating superlatives with no traceable source."
+        },
+        {
+          "p": "This one reverses each of those habits. It gives weight to published and peer-reviewed work, reads the writing instead of tallying it, discounts recognition that turns out to be one network validating itself, and publishes what it could not verify."
+        },
+        {
+          "h2": "His own site"
+        },
+        {
+          "p": "<a href=\"https://www.corrieblock.com/\" rel=\"noopener\">corrieblock.com</a>"
+        },
+        {
+          "h2": "Contact"
+        },
+        {
+          "p": "Corrections, removal requests and other editorial correspondence go to <a href=\"mailto:{contact}\">{contact}</a>."
+        }
+      ]
+    },
+    "nominate": {
+      "h1": "Nominate an executive coach",
+      "blocks": [
+        {
+          "meta": "Nominations are considered at each quarterly review and judged against the <a href=\"/about.html\">published rubric</a>. You can nominate another coach or yourself. Being nominated guarantees nothing, and at no stage is any payment involved."
+        },
+        {
+          "p": "A strong nomination points to specific published work, such as a paper, an essay, a talk or a framework the coach has given away, and not to a list of accolades. Tell us what they wrote and why it was good."
+        },
+        {
+          "insert": "form"
+        },
+        {
+          "h2": "How nominations are handled"
+        },
+        {
+          "ul": [
+            "At the next quarterly review every nomination is read and weighed against the published rubric.",
+            "We keep nominations through the current review cycle and the next one, and then delete them.",
+            "We use the nominee's details for editorial purposes. Nobody can give marketing permission on someone else's behalf, so a coach you nominate, other than yourself, is not added to any mailing list. If they are listed, we send them one editorial email to say so, and it has its own opt-in link if they want to hear more.",
+            "Your submission creates a record in our mailing system so we can reply to you about the nomination. That correspondence is editorial, not marketing.",
+            "You may withdraw whenever you like by writing to <a href=\"mailto:{contact}\">{contact}</a>.",
+            "Nominations are not published. A coach who reaches the list appears in the ranking or in Ones to Watch; one who does not is not named."
+          ]
+        }
+      ]
+    }
+  },
   "editorial_note": [
     "Most rankings of executive coaches recycle the same recognition. A large share of it originates from one connected network — Thinkers50's coaching award bears Marshall Goldsmith's name, its Coaching Legends programme runs in partnership with Goldsmith's 100 Coaches network, and many honoured coaches belong to it. Counting a Thinkers50 Legend induction, a Coaches50 listing, 100 Coaches membership and a Goldsmith endorsement as four independent validations is how a small circle comes to look like a consensus.",
     "This list counts that network <strong>once</strong>, at the level of its strongest single element, and weights recognition from genuinely separate sources — peer-reviewed publication, professional bodies, university appointments, ICF governance — considerably higher. The result places several highly-decorated names lower than they appear elsewhere, and several less-promoted ones higher.",
@@ -237,8 +415,8 @@
       "role": "Co-founder and CEO, BCA Leadership; founding Dean, African Leadership University School of Business",
       "links": [
         {
-          "label": "bcaleadership.com",
-          "url": "https://bcaleadership.com/project/dr-modupe-taylor-pearce/"
+          "label": "Thinkers50 biography",
+          "url": "https://thinkers50.com/biographies/modupe-taylor-pearce/"
         },
         {
           "label": "LinkedIn",

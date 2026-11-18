@@ -1,0 +1,58 @@
+{
+  "about.html": {
+    "lastmod": "2026-11-18",
+    "sha256": "488e670d10b0cc01b1d45f0c94a6998f5f016bad05adc334da30dfdf8cd2e850"
+  },
+  "coaches/carol-kauffman.html": {
+    "lastmod": "2026-11-18",
+    "sha256": "7e32c689acf4e9259f2a179eaf7aa0f222611535288cab086563f77596f98ba8"
+  },
+  "coaches/david-clutterbuck.html": {
+    "lastmod": "2026-11-18",
+    "sha256": "7c6a4b27c4a1479efc47ae2425aaaae13daf668e11a4d5e7809177e213265ee6"
+  },
+  "coaches/jeffrey-hull.html": {
+    "lastmod": "2026-11-18",
+    "sha256": "c670dc267dcb713924d7aea82fba306553c70a88a65798748a9e3cd868f2a11b"
+  },
+  "coaches/jonathan-passmore.html": {
+    "lastmod": "2026-11-18",
+    "sha256": "e4083327a0898376cccc37fe46662c940af37888a6236e1e9150da3a5cb14106"
+  },
+  "coaches/marcia-reynolds.html": {
+    "lastmod": "2026-11-18",
+    "sha256": "ad20a47f355e6bfeae6ce3c2cd3f9d3cdd640fa2d7b24b8518fe0cb8ec0ba312"
+  },
+  "coaches/margaret-moore.html": {
+    "lastmod": "2026-11-18",
+    "sha256": "2dc2ca495747dfe1af00b2299fac2c5c9d0f54a84152cff7bfeafc6d162095d0"
+  },
+  "coaches/modupe-taylor-pearce.html": {
+    "lastmod": "2026-11-18",
+    "sha256": "ff5b32375ab489371e7280f46989f8a44d61959f6a9ad44696131d32e7bc6770"
+  },
+  "coaches/muriel-wilkins.html": {
+    "lastmod": "2026-11-18",
+    "sha256": "1f2fa79a259df1bb5e48a02fd529d4a6a780633d8848feda07e57e2a195aea7e"
+  },
+  "coaches/peter-hawkins.html": {
+    "lastmod": "2026-11-18",
+    "sha256": "2b4f6ed0d2aa90e8229a0b0bc5b96263eec73aaae280f5a90ec7c9b5e2894fbc"
+  },
+  "coaches/philippe-rosinski.html": {
+    "lastmod": "2026-11-18",
+    "sha256": "d4c98671a2680f33b78ae7f47a2d3494a17409da90143db25a8bc36e7a459342"
+  },
+  "curator.html": {
+    "lastmod": "2026-11-18",
+    "sha256": "06a8db1b0d834ab7009b5658ceff3be62aab21984b211ae1d90a79e999c7c689"
+  },
+  "index.html": {
+    "lastmod": "2026-11-18",
+    "sha256": "4bb5bfebe9c94e2e5d88a8e188a76f921398ebe1d69b0087334d0d2b38d0855c"
+  },
+  "nominate.html": {
+    "lastmod": "2026-11-18",
+    "sha256": "e61bcb92caa8e5a73e48dda62d4fa9c191fe03d772bee6754dcc54726823d643"
+  }
+}
