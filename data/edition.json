@@ -7,7 +7,34 @@
     "published": "2026-08-10",
     "next_review": "2026-12-10",
     "curator": "Dr Corrie Jonn Block",
-    "contact": "admin@cxocoaches.com"
+    "contact": "admin@cxocoaches.com",
+    "weights": [
+      [
+        "30%",
+        "Published body of work",
+        "Books with recognised trade or academic publishers. Peer-reviewed journal articles and book chapters. Research the coach originated rather than summarised. Recency is weighted: work in the last 36 months counts for more than a single title from 2009."
+      ],
+      [
+        "25%",
+        "Teaching in public",
+        "Writing that transfers a method to the reader. Assessed <strong>channel-agnostically</strong> — a piece is judged on what it contains, not where it appeared. A strong essay on a paid platform outscores a weak one in a journal."
+      ],
+      [
+        "20%",
+        "Independent recognition",
+        "Juried, third-party honours, adjusted for interlink as set out below. Fee-paying platforms and memberships never count here."
+      ],
+      [
+        "15%",
+        "Generosity and openness",
+        "Scored on observable proxies, listed below. Each scored entry cites at least one specific, linkable instance. No instance, no score."
+      ],
+      [
+        "10%",
+        "Practice standing and executive grounding",
+        "Professional qualification by any recognised route, read for what it certifies rather than which body issued it (see below). The coach's own senior leadership experience, where it is on the public record. Years in senior-executive practice, client tier where publicly disclosed by the coach or client, and faculty or institutional appointments."
+      ]
+    ]
   },
   "pages": {
     "about": {
@@ -81,12 +108,28 @@
           "insert": "generosity"
         },
         {
+          "h2": "How credentials are read"
+        },
+        {
+          "p": "Executive coaching asks for more than a coaching method. A senior leader often needs a coach who can draw out their own thinking and who can also advise from experience of comparable responsibility. A general coaching credential is good evidence of the first and says little about the second. So no coaching body's credential is treated as the mark of an executive coach, none is required, and no list in this network is built on one body's register."
+        },
+        {
+          "ul": [
+            "<strong>Executive-coaching accreditation and graduate qualifications in executive coaching</strong>, from a professional body or from a university or business school, count for more than a general coaching credential at a similar level, because they assess executive work specifically.",
+            "<strong>General coaching credentials</strong>, from ICF, EMCC, the Association for Coaching or a comparable body, are read as evidence of training and supervised practice in coaching. No body is preferred to another.",
+            "<strong>Regulated professions with a public register</strong>, such as practitioner psychology, are a credential route in their own right, read from the regulator's register.",
+            "<strong>The coach's own senior leadership experience</strong> is credited separately, from the public record: a role held as an officer or director, or at the head of a function or business. It is not a credential. This is where a coach's capacity to advise from experience is credited.",
+            "<strong>Not counted as credentials:</strong> certificates of attendance, licences to deliver a proprietary tool or programme, and membership of a body that involves no assessment.",
+            "<strong>No credential, qualification or programme connected to the curator</strong> carries weight on any list."
+          ]
+        },
+        {
           "h2": "Standards of verification"
         },
         {
           "ul": [
             "Every factual claim has a citable public source, and each source is logged with its access date.",
-            "Unless a credential has been checked against the body that issued it, it is described as published rather than verified. ICF's register carries a disclaimer that ICF does not verify the qualifications it lists, which is why entries read “as published by” and do not imply a registry check.",
+            "Unless a credential has been checked with the body that issued it, it is described as published rather than verified. Several registers, ICF's among them, state that they do not verify what they list, which is why entries read “as published by” and do not imply a check.",
             "Claims that cannot be sourced are omitted; nothing is estimated or inferred in their place.",
             "Any superlative is attributed in the entry itself to the person who made it.",
             "No client is named unless either the client or the coach has made the engagement public."
@@ -189,7 +232,7 @@
   },
   "editorial_note": [
     "Most rankings of executive coaches recycle the same recognition. A large share of it originates from one connected network — Thinkers50's coaching award bears Marshall Goldsmith's name, its Coaching Legends programme runs in partnership with Goldsmith's 100 Coaches network, and many honoured coaches belong to it. Counting a Thinkers50 Legend induction, a Coaches50 listing, 100 Coaches membership and a Goldsmith endorsement as four independent validations is how a small circle comes to look like a consensus.",
-    "This list counts that network <strong>once</strong>, at the level of its strongest single element, and weights recognition from genuinely separate sources — peer-reviewed publication, professional bodies, university appointments, ICF governance — considerably higher. The result places several highly-decorated names lower than they appear elsewhere, and several less-promoted ones higher.",
+    "This list counts that network <strong>once</strong>, at the level of its strongest single element, and weights recognition from genuinely separate sources — peer-reviewed publication, university appointments, governance of professional bodies — considerably higher. The result places several highly-decorated names lower than they appear elsewhere, and several less-promoted ones higher.",
     "<strong>Disclosed bias.</strong> The recognition bodies in this field are overwhelmingly UK and US based, and this list reflects that. Eight of ten entries practise from the US or UK. That is a limitation of the available evidence, not a judgement about where good coaching happens."
   ],
   "coaches": [
@@ -441,5 +484,11 @@
     }
   ],
   "not_included": [],
-  "outstanding": []
+  "outstanding": [],
+  "changelog": [
+    {
+      "date": "2026-12-02",
+      "text": "Method revised: credentials are now read across all recognised routes, with no single body's register used as a test, and the coach's own senior leadership experience is credited under practice standing. The positions below are unchanged until the review of 10 December 2026, which applies the revised reading to every entry."
+    }
+  ]
 }
