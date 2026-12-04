@@ -1,7 +1,7 @@
 {
   "about.html": {
-    "lastmod": "2026-12-03",
-    "sha256": "d2283ddbd7ba5f80fb859aeda8a522ed32398d31631a00f306fd30da41fcf542"
+    "lastmod": "2026-12-04",
+    "sha256": "0aa601d9726591873867a16496878b74ae639cf97e0866619fb055bd69c4f517"
   },
   "coaches/carol-kauffman.html": {
     "lastmod": "2026-12-03",
@@ -52,7 +52,7 @@
     "sha256": "9976455992101cc3e14b1f0ed947cdb2ae46b79fc2cf13a7e60f86f2d4d65ff9"
   },
   "nominate.html": {
-    "lastmod": "2026-12-03",
-    "sha256": "3f5e4da739c717c3475da8606a05b67c88b1386d7f660e0aaf3c67e922dee2bd"
+    "lastmod": "2026-12-04",
+    "sha256": "745f55665b5fe8f50e484b00adb1e293e1fd3b8ff1edbcb30890a54069c84076"
   }
 }
